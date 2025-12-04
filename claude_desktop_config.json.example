@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "my-weather-server": {
+      "transport": "http",
+      "url": "http://localhost:8080/mcp",
+      "headers": {
+        "Authorization": "Bearer supersecret-test-key"
+      },
+      "id": "my-weather-server",
+      "title": "Local Weather MCP Server (example)"
+    }
+  }
+}
